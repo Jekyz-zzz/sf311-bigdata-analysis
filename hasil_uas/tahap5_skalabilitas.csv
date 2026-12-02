@@ -1,0 +1,7 @@
+aspek,hasil
+Alat yang dipakai,"Pandas di Google Colab (1 mesin), data dibaca dari BigQuery"
+Waktu baca dari BigQuery,5.1 detik (BigQuery Storage API)
+Waktu proses cleaning R1–R9,20.7 detik
+Waktu muat ke BigQuery,28.8 detik
+Memori DataFrame (sebelum → sesudah),"1,052 MB → 1,267 MB"
+Kendala dan solusi,"Tabel penuh 8,9 juta baris tidak praktis dimuat di satu mesin; periode dan kolom disaring dulu di BigQuery sehingga Pandas hanya memproses subset yang relevan"

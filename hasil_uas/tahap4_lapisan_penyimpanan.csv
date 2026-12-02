@@ -1,0 +1,6 @@
+lapisan,lokasi,format,baris,kolom,ukuran_MB,cluster
+"Sumber (tabel publik, tidak diubah)",bigquery-public-data.san_francisco_311.311_service_requests,Tabel BigQuery (kolumnar),"8,898,623",19,3045.3,-
+Raw,belajar-bigquery-515007.sf311.raw_2023_2025,Tabel BigQuery (kolumnar),"2,437,792",12,368.9,-
+Clean,belajar-bigquery-515007.sf311.clean,Tabel BigQuery (kolumnar),"2,362,115",14,385.3,-
+Analytics,belajar-bigquery-515007.sf311.analytics,Tabel BigQuery (kolumnar),"2,362,115",24,572.6,"tanggal_lapor, category, source"
+Referensi,belajar-bigquery-515007.sf311.ref_kategori,Tabel BigQuery (kolumnar),118,2,0.0,-
