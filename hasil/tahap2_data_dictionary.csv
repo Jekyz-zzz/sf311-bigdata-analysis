@@ -1,0 +1,20 @@
+nama_kolom,tipe_data,deskripsi,contoh_nilai
+unique_key,INTEGER,,11615760
+created_date,TIMESTAMP,,2019-10-29 07:34:16+00:00
+closed_date,TIMESTAMP,,2019-11-04 12:53:04+00:00
+resolution_action_updated_date,TIMESTAMP,,2019-11-04 12:53:04+00:00
+status,STRING,,Closed
+status_notes,STRING,,Case Transferred - Customer may follow up with Muni Customer Service if desired at 415.701.5649 or MuniCustomerService@SFMTA.com
+agency_name,STRING,,SSP - MTA Feedback Queue
+category,STRING,,MUNI Feedback
+complaint_type,STRING,,MUNI  -
+descriptor,STRING,,
+incident_address,STRING,,Not associated with a specific address
+supervisor_district,INTEGER,,
+neighborhood,STRING,,
+location,STRING,,"(0.0, 0.0)"
+source,STRING,,Web
+media_url,STRING,,
+latitude,FLOAT,,0.0
+longitude,FLOAT,,0.0
+police_district,STRING,,
