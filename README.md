@@ -19,7 +19,7 @@ sf311.raw_2023_2025      ← lapisan Raw
 sf311.clean              ← lapisan Clean
    │  SQL: JOIN sf311.ref_kategori, fitur turunan, window function median per kategori
    ▼
-sf311.analytics          ← lapisan Analytics (partisi per bulan, cluster category + source)
+sf311.analytics          ← lapisan Analytics (cluster tanggal_lapor + category + source)
    │
    ├── 8 analisis SQL (A1–A8) + metrik performa
    └── Dashboard Looker Studio
@@ -37,7 +37,12 @@ sf311.analytics          ← lapisan Analytics (partisi per bulan, cluster categ
 2. Buka `uas_bigdata_sf311.ipynb` di Google Colab, ubah `PROJECT_ID` di sel Setup.
 3. Runtime → Run all, lalu login dengan akun Google yang sama.
 4. Semua hasil tersimpan di folder `hasil/` dan terunduh sebagai `hasil_uas.zip`.
-5. Hubungkan Looker Studio ke tabel `sf311.analytics` untuk dashboard.
+5. Hubungkan Looker Studio (kini Data Studio) ke tabel `sf311.analytics` untuk dashboard.
+
+## Dashboard
+https://datastudio.google.com/reporting/690b595d-8fcd-44f6-8d23-f9cb8dfab744
+
+7 visual (total laporan, persentase tertunda, tren bulanan, tabel wilayah, kelompok kategori, saluran, hari) dan 4 filter (rentang tanggal, kelompok kategori, saluran, wilayah).
 
 ## Catatan kualitas data
 - Kolom waktu hanya berisi jam 1–12 (keterangan AM/PM hilang), sehingga durasi dihitung dalam **hari kalender**.
