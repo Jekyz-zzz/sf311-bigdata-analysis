@@ -1,3 +1,3 @@
 perbandingan,teknik,data_sebelum_MB,data_sesudah_MB,waktu_sebelum_detik,waktu_sesudah_detik,penghematan_data_%
-Laporan parkir per bulan 2025,"Tabel analitik ber-cluster (tanggal_lapor, category) vs tabel publik mentah",341.28,41.68,0.71,0.56,87.8
-Ambil data Juni 2025,Pemilihan kolom (bukan SELECT *),140.85,22.94,0.57,0.57,83.7
+Laporan parkir per bulan 2025,Partisi bulan + cluster category,341.28,0.0,0.93,0.66,100.0
+Ambil data Juni 2025,Pemilihan kolom (bukan SELECT *),0.0,0.0,0.65,0.76,
