@@ -1,9 +1,0 @@
-fitur,rumus,tujuan
-hari_selesai,DATE(closed_date) − DATE(created_date),Lama penyelesaian (kebal masalah AM/PM)
-median_kategori,"PERCENTILE_CONT(hari_selesai, 0.5) OVER (PARTITION BY category)",Standar waktu wajar tiap kategori
-lebih_lambat,1 jika hari_selesai > median_kategori,KPI keterlambatan yang adil antar kategori
-kelompok_kategori,JOIN ke ref_kategori,Menyatukan nama kategori yang berganti
-"nama_hari, akhir_pekan",EXTRACT(DAYOFWEEK FROM tanggal_lapor),Pola hari
-"tahun, bulan, bulan_lapor",EXTRACT / DATE_TRUNC tanggal_lapor,Tren dan partisi
-kelompok_saluran,"MOBILE* → APLIKASI; WEB, PHONE, TWITTER; LAINNYA",Perbandingan saluran
-durasi_ekstrem,hari_selesai > 365,Menandai kasus sangat lama

@@ -1,6 +1,0 @@
-,Sebelum,Sesudah
-Jumlah baris,"2,437,792","2,362,115"
-Persentase data kosong (kolom utama),0.84%,0.20%
-Jumlah duplikat (unique_key),0,0
-Jumlah nilai di luar rentang,"269,750",0
-Ukuran data (memori Pandas),"1,052 MB","1,267 MB"

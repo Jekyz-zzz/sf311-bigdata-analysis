@@ -1,3 +1,0 @@
-no,langkah,perintah,hasil
-1,Baca metadata tabel publik,client.get_table(SUMBER),"8,898,623 baris, 3.05 GB, 19 kolom"
-2,Salin periode 2023–2025 dan kolom relevan ke lapisan raw,CREATE OR REPLACE TABLE sf311.raw_2023_2025 AS SELECT ... WHERE DATE(created_date) BETWEEN '2023-01-01' AND '2025-12-31',"2,437,792 baris, 368.9 MB, 12 kolom"
